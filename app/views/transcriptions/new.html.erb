@@ -1,0 +1,21 @@
+<div class="container" data-controller="transcribe"
+     data-transcribe-create-url-value="<%= transcriptions_path %>"
+     >
+  <h1>Voice Transcription &amp; Summary</h1>
+
+  <div>
+    <button data-action="click->transcribe#start" id="startBtn">Start Listening</button>
+    <button data-action="click->transcribe#stop" id="stopBtn" disabled>Stop Listening</button>
+  </div>
+
+  <h3>Live (client-side) transcription</h3>
+  <div id="liveTranscription" data-transcribe-target="live">Press Start…</div>
+
+  <h3>Server-side transcription</h3>
+  <div id="serverTranscription" data-transcribe-target="server">—</div>
+
+  <h3>Summary</h3>
+  <div id="summary" data-transcribe-target="summary">—</div>
+
+  <div id="status" data-transcribe-target="status">idle</div>
+</div>
